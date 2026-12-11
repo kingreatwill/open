@@ -392,7 +392,7 @@ Web服务器网关接口。是为 Python 语言定义的Web服务器和Web应用
 ![](img/python-uwsgi.jpg)
 
 **如果你使用Python语言，推荐你使用 Gunicorn 来部署，希望大家重视生产环境**
-> [gunicorn 文档](https://docs.gunicorn.org/en/stable/run.html#commands)
+> [gunicorn 文档](https://gunicorn.org/run/#commands)
 > [gunicorn code 7.2k](https://github.com/benoitc/gunicorn)
 
 
