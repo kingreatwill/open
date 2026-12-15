@@ -127,3 +127,5 @@ pdf-latex.toc
 pdf-latex.out
 .DS_Store
 /.obsidian
+output/
+tmp/
