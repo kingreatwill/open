@@ -137,7 +137,7 @@ CERT_FILE = E:/git/gitea/custom/https/cert.pem
 KEY_FILE = E:/git/gitea/custom/https/key.pem
 ```
 https://docs.gitea.io/zh-cn/config-cheat-sheet/
-https://docs.gitea.io/en-us/config-cheat-sheet/
+https://docs.gitea.com/administration/config-cheat-sheet
 
 
 ## 创建仓库
