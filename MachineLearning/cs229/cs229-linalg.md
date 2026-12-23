@@ -162,7 +162,7 @@ $$
 \end{bmatrix}
 \begin{bmatrix}x_1 \\ x_2 \\ \vdots \\ x_n \end{bmatrix}=
 [a^1]x_1 + [a^2]x_2 + \cdots +[a^n]x_n
-\label{1}\tag{1}
+\tag{1}
 $$
 
 换句话说，$\boldsymbol{y}$是$A$的列的<span id="linear_combination"></span>**线性组合**，其中线性组合的系数由$\boldsymbol{x}$的元素给出。
@@ -265,7 +265,7 @@ C = AB = A
   Ab^1 & Ab^2 & \cdots & Ab^p \\
   \text{\textbar} & \text{\textbar} &  & \text{\textbar}
 \end{bmatrix}
-\label{2}\tag{2}
+\tag{2}
 $$
 
 这里$C$的第$i$列由矩阵-向量乘积给出，右边的向量为$c_i = Ab_i$。
