@@ -554,7 +554,7 @@ $$
 
 $$
 \|U x\|_{2}=\|x\|_{2}
-\label{3}\tag{3}
+\tag{3}
 $$
 
 对于任何 $x\in \mathbb{R}^n$ , $U\in \mathbb{R}^{n \times n}$是正交矩阵。
@@ -644,7 +644,7 @@ A=
   1 & 3 \\
   3 & 2
 \end{bmatrix}
-\label{4}\tag{4}
+\tag{4}
 $$
 
 它的矩阵的行是：
@@ -875,7 +875,7 @@ $$
 
 $$
 U=\left[\begin{array}{cccc}{ |} & { |} & {} & { |} \\ {u_{1}} & {u_{2}} & {\cdots} & {u_{n}} \\ { |} & { |} & {} & { |}\end{array}\right]
-\label{5}\tag{5}
+\tag{5}
 $$
 
 设$\Lambda= \operatorname{diag}(\lambda_1,\cdots,\lambda_n)$是包含$\lambda_1,\cdots,\lambda_n$作为对角线上的元素的对角矩阵。 使用 2.3 节的方程$\eqref{2}$中的矩阵 - 矩阵向量乘法的方法，我们可以验证：
@@ -897,7 +897,7 @@ $$
 
 $$
 A=AUU^T=U\Lambda U^T
-\label{6}\tag{6}
+\tag{6}
 $$
 
 这种$A$的新的表示形式为$U\Lambda U^T$，通常称为矩阵$A$的**对角化**<span id="diagonalizing"></span>。术语对角化是这样来的：通过这种表示，我们通常可以有效地将对称矩阵$A$视为对角矩阵--这更容易理解--关于由特征向量$U$定义的基础， 我们将通过几个例子详细说明。
@@ -937,14 +937,14 @@ U^{T} U \Lambda U^{T} U \Lambda U^{T} U \Lambda U^{T} x=
 \left[\begin{array}{c}
 {\lambda_{1}^{3} \hat{x}_{1}} \\ {\lambda_{2}^{3} \hat{x}_{2}} \\ {\vdots} \\ {\lambda_{n}^{3} \hat{x}_{n}}
 \end{array}\right]
-\label{7}\tag{7}
+\tag{7}
 $$
 
 **“对角化”二次型**。作为直接推论，二次型$x^TAx$也可以在新的基上简化。
 
 $$
 x^{T} A x=x^{T} U \Lambda U^{T} x=\hat{x}^T \Lambda \hat{x}=\sum_{i=1}^{n} \lambda_{i} \hat{x}_{i}^{2}
-\label{8}\tag{8}
+\tag{8}
 $$
 
 (回想一下，在旧的表示法中，$x^{T} A x=\sum_{i=1, j=1}^{n} x_{i} x_{j} A_{i j}$涉及一个$n^2$项的和，而不是上面等式中的$n$项。)利用这个观点，我们还可以证明矩阵$A$的正定性完全取决于其特征值的符号：
@@ -964,7 +964,7 @@ $$
 
 $$
 \max _{x \in \mathbb{R}^{n}} \ x^{T} A x=\sum_{i=1}^{n} \lambda_{i} \hat{x}_{i}^{2} \quad \text { subject to }\|x\|_{2}^{2}=1
-\label{9}\tag{9}
+\tag{9}
 $$
 
 也就是说，我们要找到（范数 1）的向量，它使二次型最大化。假设特征值的阶数为$\lambda_1 \geq \lambda _2 \geq \cdots \lambda_n$，此优化问题的最优值为$\lambda_1$，且与$\lambda_1$对应的任何特征向量$u_1$都是最大值之一。（如果$\lambda_1 > \lambda_2$，那么有一个与特征值$\lambda_1$对应的唯一特征向量，它是上面那个优化问题$\eqref{9}$的唯一最大值。）
